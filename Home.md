@@ -16,4 +16,4 @@ npm run dev
 cd server
 npm run dev
 
-# Both client/server are in watch mode and will reload. Note - use port 8080 for client in dev mode.
+### Both client/server are in watch mode and will reload. Note - use port 8080 for client in dev mode.
