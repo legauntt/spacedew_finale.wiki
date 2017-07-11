@@ -1,4 +1,4 @@
-Running The Thing
+# Running The Thing
 
 git clone https://github.com/Pancakeo/spacedew_finale
 cd client
