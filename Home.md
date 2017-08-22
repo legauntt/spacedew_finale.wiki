@@ -2,6 +2,8 @@
 
 # Running The Thing
 
+Note: Requires MongoDB (3.2+) be installed and running. Or, consider using an in-memory-mongo.
+
 ```
 git clone https://github.com/Pancakeo/spacedew_finale
 cd client
