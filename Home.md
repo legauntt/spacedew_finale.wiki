@@ -28,4 +28,6 @@ cd server
 npm run dev
 ```
 
-### Both client/server are in watch mode and will reload if a file changes. Note - use port 8080 for client in dev mode.
+### Both client/server are in watch mode and will reload if a file changes.
+
+To view the rye, goto http://localhost:8080
